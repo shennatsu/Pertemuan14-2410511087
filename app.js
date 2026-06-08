@@ -44,4 +44,4 @@ app.post('/api/devices/:id/command', (req, res) => {
  mqttClient.publish(topic, JSON.stringify({ command, value }));
  res.json({ status: 'sent', topic });
 });
-app.listen(3000, () => console.log('IoT Service running on port 3000'));
+app.listen(4087, () => console.log('IoT Service running on port 4087'));
